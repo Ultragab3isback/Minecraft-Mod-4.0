@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.example.cheatmenu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LivingEntityMixin",
+    "LocalPlayerMixin",
+    "GameRendererMixin",
+    "PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
